@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\kay\u0131t ekran\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\kay\u0131t ekran\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\veri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\veri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\gez\u0130nme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\gez\u0130nme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\\u0130lanekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\\u0130lanekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\\u0130lanekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\\u0130lanekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\proje yem\u0130n b\u0130llah bu\\\u0130nceleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\\u0130nceleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\kay\u0131t ekran\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\kay\u0131t ekran\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\\u0130nceleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\\u0130nceleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|c:\\users\\user\\source\\repos\\proje yem\u0130n b\u0130llah bu\\proje yem\u0130n b\u0130llah bu\\kullan\u0131c\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B985C6-DFED-4272-B5BB-F41C9B125D7A}|PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU.csproj|solutionrelative:proje yem\u0130n b\u0130llah bu\\kullan\u0131c\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "veri.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\veri.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\veri.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\veri.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\veri.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAD4vyAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:09:44.396Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:10:44.018Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:31:58.154Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:44:21.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kay\u0131t ekran\u0131.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T19:41:12.404Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.Designer.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.Designer.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:58:15.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:31:48.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form3.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:58:09.181Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T16:20:50.428Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form2.Designer.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form2.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T18:57:53.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form4.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form4.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Form4.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Form4.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Form4.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:31:40.356Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GEZ\u0130NME.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\GEZ\u0130NME.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\GEZ\u0130NME.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\GEZ\u0130NME.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\GEZ\u0130NME.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAEwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:51:33.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "\u0130lanEkleme.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAMwDEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T19:16:18.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "\u0130lanEkleme.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130lanEkleme.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:25:15.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "\u0130nceleme.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs [Tasar\u0131m]",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T19:33:13.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Kay\u0131t ekran\u0131.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\Kay\u0131t ekran\u0131.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA0wDgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T19:48:02.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "\u0130nceleme.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\\u0130nceleme.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:58:08.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "kullan\u0131c\u0131.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\kullan\u0131c\u0131.cs",
+              "RelativeDocumentMoniker": "PROJE YEM\u0130N B\u0130LLAH BU\\kullan\u0131c\u0131.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\PROJE YEM\u0130N B\u0130LLAH BU\\PROJE YEM\u0130N B\u0130LLAH BU\\kullan\u0131c\u0131.cs",
+              "RelativeToolTip": "PROJE YEM\u0130N B\u0130LLAH BU\\kullan\u0131c\u0131.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:12:49.153Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
